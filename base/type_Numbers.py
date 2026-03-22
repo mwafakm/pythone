@@ -1,0 +1,6 @@
+print(10)
+print(10.5)
+print(3 + 4j)
+print(type(10))
+print(type(10.5))
+print(type(3 + 4j))

@@ -1,0 +1,482 @@
+# ============================================
+# أشهر مكتبات Python والأكثر استخداماً
+# تم تحديث الإصدارات لتكون متوافقة مع Python 3.14
+# ============================================
+
+# ============================================
+# المكتبات الأساسية والضرورية
+# ============================================
+requests
+numpy
+pandas
+matplotlib
+beautifulsoup4
+pillow
+scikit-learn
+opencv-python-headless
+selenium
+sqlalchemy
+pytest
+jupyter
+notebook
+python-dateutil
+openpyxl
+ujson
+python-dotenv
+click
+pyyaml
+pymongo
+redis
+fastapi
+uvicorn[standard]
+xlsxwriter
+pytz
+cryptography
+paramiko
+
+# ============================================
+# مكتبات تطبيقات Windows (GUI)
+# ============================================
+PyQt5
+PyQt6
+kivy
+wxPython
+customtkinter
+PySide6
+dearpygui
+
+# ============================================
+# مكتبات الويب
+# ============================================
+flask
+django
+aiohttp
+tornado
+bottle
+quart
+sanic
+websockets
+requests-html
+scrapy
+httpx
+websocket-client
+flask-restful
+django-rest-framework
+
+# ============================================
+# مكتبات بناء وتغليف تطبيقات Android
+# ============================================
+buildozer
+python-for-android
+pyjnius
+plyer
+
+# ============================================
+# مكتبات الملفات والمعالجة
+# ============================================
+PyPDF2
+reportlab
+python-docx
+python-pptx
+lxml
+xlrd
+xlwt
+pdfplumber
+weasyprint
+img2pdf
+pdf2image
+
+# ============================================
+# مكتبات الصوت والفيديو
+# ============================================
+pyaudio
+moviepy
+opencv-python
+scikit-image
+imageio
+pydub
+librosa
+speechrecognition
+pocketsphinx
+gtts
+pyttsx3
+
+# ============================================
+# مكتبات التعلم الآلي والذكاء الاصطناعي
+# ============================================
+tensorflow
+torch
+keras
+transformers
+nltk
+spacy
+scikit-image
+face-recognition
+xgboost
+lightgbm
+catboost
+
+# ============================================
+# مكتبات معالجة اللغة الطبيعية
+# ============================================
+nltk
+spacy
+transformers
+langchain
+googletrans
+deep-translator
+
+# ============================================
+# مكتبات OCR ومعالجة النصوص
+# ============================================
+pytesseract
+easyocr
+pyzbar
+qrcode
+
+# ============================================
+# مكتبات قواعد البيانات
+# ============================================
+psycopg2
+mysql-connector-python
+pymssql
+peewee
+tortoise-orm
+
+# ============================================
+# مكتبات Caching والتخزين
+# ============================================
+cachetools
+diskcache
+
+# ============================================
+# مكتبات Logging والمراقبة
+# ============================================
+loguru
+structlog
+python-json-logger
+sentry-sdk
+
+# ============================================
+# مكتبات Configuration
+# ============================================
+configparser
+dynaconf
+python-decouple
+environs
+
+# ============================================
+# مكتبات Validation
+# ============================================
+cerberus
+marshmallow
+pydantic
+voluptuous
+
+# ============================================
+# مكتبات Async والبرمجة غير المتزامنة
+# ============================================
+aiofiles
+aiosqlite
+asyncio
+
+# ============================================
+# مكتبات System والعمليات
+# ============================================
+psutil
+pywin32
+wmi
+watchdog
+
+# ============================================
+# مكتبات Progress Bars و CLI
+# ============================================
+tqdm
+progressbar2
+rich
+typer
+
+# ============================================
+# مكتبات Time والتوقيت
+# ============================================
+arrow
+pendulum
+schedule
+apscheduler
+python-crontab
+
+# ============================================
+# مكتبات Math والعلوم
+# ============================================
+scipy
+sympy
+statsmodels
+prophet
+
+# ============================================
+# مكتبات Visualization المتقدمة
+# ============================================
+seaborn
+plotly
+bokeh
+dash
+streamlit
+
+# ============================================
+# مكتبات Data Science المتقدمة
+# ============================================
+jupyterlab
+ipython
+dask
+polars
+modin
+
+# ============================================
+# مكتبات APIs والخدمات الخارجية
+# ============================================
+tweepy
+google-api-python-client
+stripe
+paypalrestsdk
+twilio
+
+# ============================================
+# مكتبات Authentication والأمان
+# ============================================
+python-jose
+passlib
+bcrypt
+pyjwt
+authlib
+requests-oauthlib
+pyotp
+
+# ============================================
+# مكتبات Security والحماية
+# ============================================
+pycryptodome
+bleach
+html-sanitizer
+flask-security
+flask-cors
+django-cors-headers
+flask-limiter
+django-ratelimit
+
+# ============================================
+# مكتبات Testing والجودة
+# ============================================
+unittest
+nose2
+coverage
+pylint
+black
+flake8
+
+# ============================================
+# مكتبات Documentation
+# ============================================
+sphinx
+mkdocs
+
+# ============================================
+# مكتبات Version Control
+# ============================================
+gitpython
+
+# ============================================
+# مكتبات Deployment والنشر
+# ============================================
+gunicorn
+waitress
+
+# ============================================
+# مكتبات Task Queues والرسائل
+# ============================================
+celery
+rq
+pika
+kafka-python
+
+# ============================================
+# مكتبات Cloud Services
+# ============================================
+boto3
+azure-sdk
+
+# ============================================
+# مكتبات Scraping المتقدمة
+# ============================================
+selenium-wire
+playwright
+mechanicalsoup
+robobrowser
+
+# ============================================
+# مكتبات Automation
+# ============================================
+pyautogui
+keyboard
+mouse
+
+# ============================================
+# مكتبات Networking المتقدمة
+# ============================================
+requests-toolbelt
+netifaces
+
+# ============================================
+# مكتبات GraphQL
+# ============================================
+graphene
+strawberry-graphql
+ariadne
+
+# ============================================
+# مكتبات Real-time Communication
+# ============================================
+socketio
+python-socketio
+aiortc
+
+# ============================================
+# مكتبات Microservices
+# ============================================
+nameko
+pyramid
+
+# ============================================
+# مكتبات Containerization
+# ============================================
+docker
+
+# ============================================
+# مكتبات Blockchain والـ Web3
+# ============================================
+web3
+bitcoin
+ethereum
+
+# ============================================
+# مكتبات Finance والتداول
+# ============================================
+yfinance
+pandas-datareader
+ccxt
+alpaca-trade-api
+
+# ============================================
+# مكتبات Gaming
+# ============================================
+pygame
+arcade
+pyglet
+panda3d
+
+# ============================================
+# مكتبات 3D Graphics
+# ============================================
+pyopengl
+moderngl
+open3d
+trimesh
+
+# ============================================
+# مكتبات Spatial Data و GIS
+# ============================================
+geopandas
+shapely
+folium
+geopy
+geocoder
+osmnx
+networkx
+igraph
+
+# ============================================
+# مكتبات Model Management
+# ============================================
+mlflow
+dvc
+wandb
+tensorboard
+shap
+lime
+optuna
+hyperopt
+
+# ============================================
+# مكتبات Vector Databases
+# ============================================
+chromadb
+faiss
+annoy
+
+# ============================================
+# مكتبات Advanced ML
+# ============================================
+auto-sklearn
+tpot
+autokeras
+imbalanced-learn
+feature-engine
+tsfresh
+mlxtend
+
+# ============================================
+# مكتبات Monitoring والمراقبة
+# ============================================
+prometheus-client
+grafana-api
+newrelic
+datadog
+
+# ============================================
+# مكتبات Search والبحث
+# ============================================
+elasticsearch
+whoosh
+
+# ============================================
+# مكتبات Recommendation Systems
+# ============================================
+surprise
+lightfm
+
+# ============================================
+# مكتبات Data Pipeline
+# ============================================
+apache-airflow
+prefect
+petl
+bonobo
+
+# ============================================
+# مكتبات Data Quality
+# ============================================
+great-expectations
+pandera
+pandas-profiling
+ydata-profiling
+
+# ============================================
+# مكتبات Performance
+# ============================================
+cprofile
+line-profiler
+memory-profiler
+pympler
+joblib
+
+# ============================================
+# مكتبات GPU Computing
+# ============================================
+cupy
+numba
+
+# ============================================
+# مكتبات Scientific Computing
+# ============================================
+biopython
+astropy
+rdkit
